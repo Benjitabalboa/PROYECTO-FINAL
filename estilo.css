@@ -1,4 +1,4 @@
-/* DREWBPEDIA - CSS simplificado y comentado */
+/* DREWBPEDIA - CSS comentado */
 
 /* 1. ESTILOS GENERALES */
 * {
@@ -68,11 +68,12 @@ header a:hover, footer a:hover {
     max-width: 100%;                 /* Ocupa todo el ancho */
     text-align: center;              /* Centra el contenido */
     background: #111116;             /* Fondo de portada */
-    padding: 70px 20px;              /* Espacio interior */
+    padding: 70px 20px;  
+                     
 }
 #inicio img {
     width: 100%;                     /* Imagen adaptable */
-    max-width: 900px;                /* Ancho máximo */
+                  
     height: 460px;                   /* Altura */
     object-fit: cover;               /* Recorta para llenar el espacio */
     object-position: top;             /* Prioriza la parte superior */
@@ -284,9 +285,17 @@ footer li {
     background: #15151d;             /* Fondo del enlace */
     padding: 8px 14px;               /* Espacio interior */
     border-radius: 8px;              /* Esquinas redondeadas */
+   align-content: center
 }
 footer img {
     width: 24px;                     /* Ancho del icono */
     height: 24px;                    /* Alto del icono */
     object-fit: contain;             /* Muestra el icono completo */
+  
+
+}
+#discografia2 img {
+    width: 160px;                     /* Ocupa todo el ancho */
+    height: 160px;                    /* Ocupa toda la altura */
+    object-fit: cover;               /* Recorta la imagen */
 }

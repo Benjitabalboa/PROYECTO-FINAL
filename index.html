@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width= , initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Título que aparece en la pestaña del navegador -->
     <title>DREWBPEDIA</title>
     <!-- Conecta este archivo HTML con tu hoja de estilos CSS -->
@@ -36,7 +36,7 @@
         <!-- Bloque temático; el atributo id="inicio" lo identifica de forma única -->
         <section id="inicio">
             <!-- Muestra una imagen; src indica la ruta del archivo y alt el texto alternativo -->
-            <img src="./assets/img/portada.jpg" alt="Inicio" width="300">
+            <img src="./assets/img/portada.jpg" alt="Inicio">
             <!-- Encabezado principal de esta sección -->
             <h1>La enciclopedia definitiva sobre el legado de Justin Bieber</h1>
         </section>
@@ -74,8 +74,7 @@
 
             <!-- Caja genérica para agrupar la columna derecha (ficha técnica) -->
             <div>
-                <p>[Foto de perfil: Una imagen de Justin de frente, nítida y de alta calidad]</p>
-                <!-- Subtítulo de tercer nivel -->
+                
                 <h3>Tabla de datos rápidos:</h3>
                 <!-- Lista de viñetas con los datos biográficos -->
                 <ul>
@@ -171,11 +170,7 @@
                 <h3>⭐ Impacto Global</h3>
                 <p><strong>Hito:</strong> Co-líder del fenómeno mundial "Despacito Remix", marcando récords históricos
                     de permanencia en el #1 de las listas internacionales.</p>
-            </div>
-
-            <!-- Contenedor de la imagen del Grammy -->
-            <div>
-                <p><img src="./assets/img/grammy.jpg" alt="GRAMMY"></p>
+                     <picture> <img src="./assets/img/grammy.jpg" alt="GRAMMY"></picture>
             </div>
         </section>
 
@@ -186,10 +181,10 @@
             <!-- Contenedor padre de la primera fila de fotos -->
             <div>   
                 <!-- Cada párrafo agrupa la foto con su texto descriptivo -->
-                <p><img src="./assets/img/myworldera2.jpg" alt="myw2"> My World Tour</p>
-                <p><img src="./assets/img/believe era.jpg" alt="blera"> Believe Tour</p>
-                <p><img src="./assets/img/purpose era 2.jpg" alt="p2"> Purpose World Tour</p>
-                <p><img src="./assets/img/justice era.webp" alt="justera"> Justice World Tour</p>
+               <figure> <img src="./assets/img/myworldera2.jpg" alt="myw2"><figcaption>MY WORLD ERA</figcaption></figure>
+                <figure> <img src="./assets/img/believe era.jpg" alt="blera"><figcaption>BELIEVE ERA</figcaption> </figure> 
+                <figure> <img src="./assets/img/purpose era 2.jpg" alt="p2"><figcaption>PURPOSE ERA</figcaption>  </figure>
+             <figure> <img src="./assets/img/justice era.webp" alt="justera"><figcaption>JUSTICE ERA</figcaption> </figure>
             </div>
         
    
@@ -197,10 +192,10 @@
             <!-- Contenedor padre (div) que agrupa la segunda fila de fotos de la galería -->
             <div>
                 <!-- Cada párrafo (<p>) funciona como una tarjeta individual para su imagen -->
-                <p> <img src="./assets/img/gala justin hailey.webp" alt="gala"> </p>
-                <p> <img src="./assets/img/drew justin bieber.jpg" alt="drewjb"> </p>
-                <p> <img src="./assets/img/first place ensayo.png" alt="ensayoblanconegro"> </p>
-                <p> <img src="./assets/img/ensato guitarra.avif" alt="guitarrajustin"></p>
+               <figure><img src="./assets/img/gala justin hailey.webp" alt="gala"> <figcaption>Foto con su espos Hailey Bieber en la gala de los Grammy</figcaption> </figure>
+                <figure> <img src="./assets/img/drew justin bieber.jpg" alt="drewjb"> <figcaption>Fit de Justin Bieber</figcaption></figure>
+                <figure> <img src="./assets/img/first place ensayo.png" alt="ensayoblanconegro"><figcaption>Ensayo de Justin Bieber</figcaption> </figure>
+                 <figure><img src="./assets/img/ensato guitarra.avif" alt="guitarrajustin"><figcaption>Justin Bieber tocando la guitarra</figcaption> </figure>
             </div>
         <!-- Cierra la sección de la galería -->
         </section>
@@ -222,18 +217,18 @@
             <!-- Lista desordenada que contiene los enlaces externos -->
             <ul>
                 <!-- Icono de Spotify -->
-                <img src="./assets/img/social.png" alt="spotify">
+                 <li><img src="./assets/img/social.png" alt="spotify"> </li>
                 <!-- Elemento de lista + enlace (a); target="_blank" abre la web en una pestaña nueva -->
                 <li><a href="https://open.spotify.com/intl-es/artist/1uNFoZAHBGtllmzznpCI3s" target="_blank">Spotify
                         Oficial de Justin Bieber</a></li>
                 
                 <!-- Icono de YouTube -->
-                <img src="./assets/img/youtube.png" alt="yt">
+               <li> <img src="./assets/img/youtube.png" alt="yt"></li>
                 <li><a href="https://www.youtube.com/channel/UCIwFjwMjI0y7PDBVEO9-bkQ" target="_blank">YouTube Oficial
                         de Justin Bieber</a></li>
                 
                 <!-- Icono de Instagram -->
-                <img src="./assets/img/instagram.png" alt="instagram">
+            <li><img src="./assets/img/instagram.png" alt="instagram"></li>
                 <li><a href="https://www.instagram.com/lilbieber/" target="_blank">Instagram Oficial de Justin
                         Bieber</a></li>
             </ul>
