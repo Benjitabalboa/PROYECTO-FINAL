@@ -147,19 +147,27 @@ header a:hover, footer a:hover {
     padding: 25px;                   /* Espacio interior */
     margin-bottom: 25px;             /* Separa las tarjetas */
     transition: 0.3s;                /* Suaviza los cambios */
-}
+    }
 #eras article:hover, #eras div:hover {
     transform: translateX(6px);     /* Mueve la tarjeta a la derecha */
     border-color: #8b5cf6;           /* Borde violeta */
 }
 #eras img {
-    width: 100%;                     /* Imagen adaptable */
-    max-width: 450px;                /* Ancho máximo */
-    height: 330px;                   /* Altura */
-    object-fit: cover;               /* Recorta para llenar */
-    object-position: top;             /* Prioriza la parte superior */
-    border-radius: 10px;             /* Esquinas redondeadas */
+  width: 100%;             /* Imagen adaptable */
+  max-width: 450px;        /* Ancho máximo */
+  height: 330px;           /* Altura */
+  object-fit: cover;       /* Recorta para llenar */
+  object-position: top;    /* Prioriza la parte superior */
+  border-radius: 10px;     /* Esquinas redondeadas */
+  display: block;          /* Necesario para centrar con márgenes */
+  margin: 0 auto;          /* Centra la imagen horizontalmente */
 }
+#eras figcaption {
+  text-align: center; /* Centra el texto */
+  margin-top: 8px;    /* Espacio opcional entre la imagen y el texto */
+}
+
+
 
 /* 6. DISCOGRAFÍA */
 #discografia ul {
